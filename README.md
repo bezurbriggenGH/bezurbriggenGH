@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="$ whoami → benjamin zurbriggen · software developer in the making. $ cat motto.txt → I build the tools I wish existed.">
+  <img src="assets/header.svg" width="100%" alt="$ whoami → benjamin zurbriggen · software developer. $ cat motto.txt → I build the tools I wish existed.">
 </p>
 
 ```text
@@ -11,11 +11,12 @@ Commands:
   build      full-stack web apps            Laravel · Angular · React · Node
   automate   tools for my own Windows desk  C# · JavaScript
   model      money: portfolios, loans, invoices (inflation included)
-  learn      English B1 → B2 · testing · system design
+  learn      testing · system design
 
 Flags:
   --open-to-work   junior / trainee roles
   --based-in       Argentina (UTC-3)
+  --english        B2 (upper-intermediate)
 ```
 
 ## 💸 Money, Argentine edition
